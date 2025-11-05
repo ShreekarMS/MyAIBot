@@ -15,14 +15,8 @@ token = os.getenv("GITHUB_TOKEN")
 if not token:
     raise ValueError("Please set GITHUB_TOKEN in environment variables")
 
-client = OpenAI(
-    base_url="https://models.github.ai/inference",
-    api_key=token,
-)
-
-
 class GitHubEmbeddings:
-    def __init__(self, model="openai/text-embedding-3-small", token_env="GITHUB_TOKEN"):
+    def __init__(self, model="openai/text-embedding-3-small"):
         self.client = OpenAI(
             base_url="https://models.github.ai/inference",
             api_key=token,
@@ -43,7 +37,7 @@ class GitHubEmbeddings:
         return self.embed_query(text)
 #####################################################
     
-st.header("Shreekar Chat Bot")
+st.header("Chat With Bot")
 
 with st.sidebar:
     st.title("Document Upload Section")
