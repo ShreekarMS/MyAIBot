@@ -37,7 +37,7 @@ class GitHubEmbeddings:
         return self.embed_query(text)
 #####################################################
     
-st.header("Chat With Bot")
+st.header("OG AI BOT!")
 
 with st.sidebar:
     st.title("Document Upload Section")
